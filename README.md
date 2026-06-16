@@ -1,6 +1,7 @@
 # 🎮 Pixel Pong
 
-A minimal retro-style **Pong clone** made with Python and Pygame.  
+A minimal retro-style **Pong clone** made with Python and Pygame 
+And LOVE of course.
 Monochrome, pixelated vibes.
 
 One player vs. computer AI.
